@@ -7308,6 +7308,7 @@ export type NotificationPopupCard = {
 	actionLabel: string | null,
 	tone: string,
 	imageUrl?: string | null,
+	imagePlayableBounds?: [(number | null), (number | null), (number | null), (number | null)] | null,
 };
 
 export type NotificationPreferences = {
